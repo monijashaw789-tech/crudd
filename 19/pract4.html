@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<input type="radio" name="option" value="html">html  
+<input type="radio"  name="option"  value="css">CSS3  
+<input type="radio"  name="option"  value="js6">JS6  
+<button onclick="showgender()">Click Here</button>
+<h1 id="text" style="color:aqua"></h1>
+
+<script>
+  function showgender()
+  {
+   let r=document.getElementsByName("option")
+    for(let i=0;i<r.length;i++)
+  {
+    if(r[i].checked)
+  {
+    document.getElementById("text").innerText=r[i].value
+  }
+  }
+  }
+
+
+</script>
+</body>
+</html>

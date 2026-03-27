@@ -1,0 +1,125 @@
+what is DOM?
+ a programming interface for web documents, representing HTML or XML as a tree structure of objects.
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading">Kodnes will vahnge</h1>
+    <h3 class="italic">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia voluptatibus, at impedit vero atque iusto mollitia voluptate quisquam nam dolorem voluptatum libero dolorum deleniti possimus numquam. Adipisci modi cumque laudantium?</h3>
+    <p>New Person gjkdfjhgkodfh hgkjhdfnkjg higkjdfhkjgkldj hgikdjrklgjdsflkj hjikgdfjlgkjlkjg</p>
+    <p class="italic">Other person </p>
+    <button type="submit" onclick="change()">click here</button>
+    <script>
+        function change()
+        {
+        document.getElementById("heading").style.color="red"
+        // document.getElementsByTagName("p")[0].style.color="green"  //as so many p stored in list index 0
+        // document.getElementsByTagName("p")[1].style.color="blue"
+        let p = document.getElementsByTagName("p")
+        for(let i=0;i<p.length;i++) {
+            p[i].style.color="brown"
+            p[i].style.background="yellow"         //one by one all list of p get colored
+        }
+    }
+    document.getElementsByClassName("italic")[1].innerHTML = "<i><b>Other person</b></i>"              //as more class name so in list index if only one is therethen index 1  and innerhtml is for change tag and nested tag
+    document.querySelector("h1").innerText="code with harry"      //innertext change the text and qeryselector select only first element
+    let t = document.querySelectorAll(".italic")         //query selector all select all element,class,id specify in.,#..........it stored in list so for loop
+     for(let i=0;i<t.length;i++) {
+            t[0].style.color="green"
+            t[1].style.background="yellow"   //one by one all list of p get colored
+          
+        }
+
+        
+
+    </script>
+</body>
+</html>
+ a programming interface for web documents, representing HTML or XML as a tree structure of objects.
+classname---list
+id---onltone
+TagName
+queryselector--one element
+queryselectorall---list  can be tag,class,id
+
+
+
+<!-- js in last execute after complete execution of html -->
+
+<!-- <doctype html>
+html root tag not necessary..
+
+dom is used to create dynamic webpage
+
+scripting language means procedural language function only.. js now is programming
+
+to communicate js with html we use DOM--
+d--html document converted to js object and then model is creates then model become document tree..
+
+DOM Tree(object)----all html tag convert to object..
+
+Doctype html..
+  \
+  \
+ \ 
+html
+
+  \
+  \
+ \\
+body
+ \
+ \
+ \
+h1 h3 p buttom
+node,root node,element node,attribute node,content node
+why use domm.
+js not understand markup we use dom..
+so that every element in html convert to dom tree..
+to understand html in js we use dom..
+access content with element....
+
+getElementsbyTagname('p')=====all p element and stored in list..(arraylist)..heterogenious collection of element..
+if so many tag with same name then it is stored in list by getelementbyid...
+we fetch individual elemen with the help of index..
+here elementsbytagname here s..
+in id as it is unique then it is getelementbyId..
+
+innerText for single text inside element
+inner for multiple line
+
+
+methods..
+
+getElementbyname -----give value inside tag....used in form and iframe..
+
+getElemetbyclassname--list..
+getElementsBytagname---list.....here s no without s..........
+getElementbyId--single element
+getElemetby
+
+
+
+queryselector---access only single elment
+queryselectorall--access all element...stored in list...
+here you can give id,class,element tag
+queyselector and all are static..no change
+other are live changble anchor onclick change..
+
+in Dom no priority..
+the method present first will execute first..
+getElementbyId.
+queryselector..
+
+document means go inside html file and access it
+
+if function in script before the head then executed as function is hoisted..
+all tagname should be access by index value...
+
+ -->

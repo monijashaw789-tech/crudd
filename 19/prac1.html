@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AddElement</title>
+    <style>
+        div {
+            height:100px;
+            width:200px;
+            border: 2px solid black;
+            background-color: aqua;
+    
+        }
+    </style>
+</head>
+<body>
+    <button onclick="add()">click add</button>
+    <button onclick="remove()">click remove</button>
+    <script>
+        function add()
+        {
+            b=document.querySelector("body")
+            dev=document.createElement("div")
+            b.appendChild(dev)
+        }
+
+        function remove()
+        {
+            b=document.querySelector("body")
+            der=document.querySelector("div")
+            b.removeChild(der)
+        }
+    </script>
+</body>
+</html>
+createelement 
+appendchild 
+removechild

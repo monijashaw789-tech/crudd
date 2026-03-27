@@ -1,0 +1,11 @@
+function cookk(callcook)
+{
+    console.log(`its is on its way`)
+    cook()
+}
+function cook()
+{
+    console.log(`lets cook`)
+}
+
+cookk(cook)

@@ -1,0 +1,54 @@
+
+form Event....Action performed on the webpage
+
+submit
+change
+focus
+blur
+input  
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label>Input: </label>
+        <input type="text" placeholder="name" id="input"  name="username">
+        <br>
+        <br>
+        <button type="submit">submit</button>
+        <script>
+            document.querySelector("form").addEventListener("submit",()=>{    //queryselector select only first
+                alert("form submitted successfully")
+            })
+
+            const input=document.getElementById("input")
+            input.addEventListener("change",(e)=> {         //event parameter
+                console.log(`input change to : ${e.target.value}`) 
+
+            })
+           input.addEventListener("focus",()=>{
+            console.log("input field focussed")
+           })
+
+           input.addEventListener("blur",()=> {
+            console.log("input box blur")
+           })
+         input.addEventListener("input",(e)=>
+        {
+            console.log(`user enter letter is ${e.target.value}`)
+        })
+        </script>
+    </form>
+</body>
+</html>
+//submit event for entire form
+//change event for input and select and change
+//focus  if cursor is in the input field
+//blur   if cursor out of input box
+//input event will collect the user type in input

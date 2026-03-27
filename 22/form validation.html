@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form >
+        <label>Name:</label>
+        <br>
+        <input type="text" name="name" id="naame" >
+        <div id="namee"></div>
+        <br><br>
+        <label>Password:</label>
+        <br>
+        <input type="text" name="name" id="pass">
+        <div id="passs"></div>
+        <br><br>
+        <label>email:</label>
+        <br>
+        <input type="email" name="name" id="email" >
+        <div id="emaill"></div>
+        <br><br>
+        <label>Phone:</label>
+        <br>
+        <input type="tel" name="name" id="phone" >
+        <div id="phonee"></div>
+        <br><br>
+        <button type="submit">submit</button>
+
+    </form>
+    <script>
+    const b = document.querySelector("form")
+    b.addEventListener("submit",(event)=>{
+           event.preventDefault()
+
+        //    let n = document.getElementById("naame").value.trim()
+
+        //    let rr = /^[A-Za-z0-9_]+$/
+        //   let d = document.getElementById("namee")
+        //    if (n.length<=2 && n.length>=1)              //here length
+        //    {
+        //       d.innerText="Name not less than 2";
+        //       d.style.color="red"
+        //    }
+        //      else if(n.length>=100)
+        //    {
+        //       d.innerText="name not more than 100";
+        //       d.style.color="red"
+        //    } 
+        //      else if(n==="")                     //here no length
+        //    {
+        //       d.innerText="name not be empty";
+        //       d.style.color="red"
+        //     //  alert("empty")
+        //    } else if (!rr.test(n))              //first regx check
+        //    {
+        //     alert("not valid")
+        //    }
+        //    else 
+        //    {
+        //     alert("valid")
+        //    }
+    
+
+  let ps=document.getElementById("pass").value.trim()
+
+  let regx=/^(?=.*[A-Z])(?=.*[a-z])(?=*[0-9])(?=.*[@#$%.])[A-Za-z0-9@#$%^]{8,}$/
+
+  let r=document.getElementById("passs")
+
+  if(ps=="")
+  {
+    r.innerText="please fill the password"
+    r.style.color="red";
+  } else if(!(regx).test(ps))
+  {
+    r.innerText="password must be minimum 8 character must one Uppercase,one lowercase,one symbol"
+    r.style.color="red"
+  } else{
+    alert("not valid")
+  }
+
+
+
+
+
+
+
+           })
+    </script>
+</body>
+</html>

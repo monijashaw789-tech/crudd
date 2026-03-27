@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sweet Bite Bakery</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff8f0;
+    }
+
+    header {
+      background: #ff7b54;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #ffb26b;
+    }
+
+    nav a {
+      padding: 14px 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background: #ff7b54;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px;
+      background: url('https://images.unsplash.com/photo-1509440159596-0249088772ff') no-repeat center/cover;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+    }
+
+    .products {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    button {
+      background: #ff7b54;
+      border: none;
+      padding: 10px;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #e85a2a;
+    }
+
+    .about, .contact {
+      padding: 30px;
+      text-align: center;
+    }
+
+    footer {
+      background: #ff7b54;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+
+    #cartCount {
+      background: white;
+      color: #ff7b54;
+      padding: 3px 8px;
+      border-radius: 50%;
+      margin-left: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍰 Sweet Bite Bakery</h1>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <a href="#">Cart <span id="cartCount">0</span></a>
+</nav>
+
+<section class="hero">
+  <h1>Freshly Baked Happiness</h1>
+  <p>Delicious cakes, pastries & more</p>
+</section>
+
+<section class="products" id="products">
+  <h2>Our Products</h2>
+  <div class="product-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1599785209707-28d0b9b1b7c4">
+      <h3>Chocolate Cake</h3>
+      <p>₹500</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c">
+      <h3>Strawberry Pastry</h3>
+      <p>₹120</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505253716362-afaea6d3d1af">
+      <h3>Donuts</h3>
+      <p>₹150</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Us</h2>
+  <p>We bake fresh and delicious treats every day using the finest ingredients.</p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: sweetbite@example.com</p>
+  <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+  <p>© 2026 Sweet Bite Bakery</p>
+</footer>
+
+<script>
+  let cart = 0;
+
+  function addToCart() {
+    cart++;
+    document.getElementById("cartCount").innerText = cart;
+  }
+</script>
+
+</body>
+</html>

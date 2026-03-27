@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassList</title>
+    <style>
+        .highlight
+        {
+            
+            color: black;
+            font-weight: bold;
+            background-color: brown;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="text">My name is gamana</h1>
+    <button onclick="addHighlight()">Add</button>
+    <button onclick="removeHighlight()">Remove</button>
+    <button onclick="ToggleHighlight()">Toggle</button>
+    <button onclick="Containss()">Contains</button>
+    <script>
+      let tex=document.getElementById("text")
+        function addHighlight()
+        {
+            
+            tex.classList.add("highlight")
+        }
+
+        function removeHighlight()
+        {
+               
+               tex.classList.remove("highlight")
+        }
+
+        function ToggleHighlight()
+        {
+           
+            tex.classList.toggle("highlight")
+        }
+
+        function Containss(){
+            if (tex.classList.contains("highlight"))
+                {
+                 alert("present")
+                }else{
+                      alert("not")
+                       }
+        }
+    </script>
+<body>
+</html>
+
+classList.add   
+classList.remove  
+classList.toggle  
+classList.contains

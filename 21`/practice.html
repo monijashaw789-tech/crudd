@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label>Input :</label>
+        <input type="text" name="name" placeholder="enter name" id="tex">
+        <br>
+        <br>
+        <button type="submit">submit</button>
+
+    </form>
+    <script>
+        document.querySelector("form").addEventListener("submit",()=>{
+            alert("submitted")
+        })
+        const r = document.getElementById("tex")
+
+        r.addEventListener("change",(e)=>{
+            console.log(`input change to ${e.target.value}`)
+        })
+
+        r.addEventListener("input",(e)=>{
+            console.log(`input value is ${e.target.value}`)
+        })
+
+        r.addEventListener("focus",()=>{
+            console.log("input is focussed")
+        })
+
+        r.addEventListener("blur",()=>{
+            console.log("input is out of focus")
+        })
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Event</title>
+    <style>
+        div {
+            height: 200px;
+            width: 200px;
+            border: 2px solid red;
+            padding: 20px;
+            margin: 20px;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <div id="ip"></div>
+    <script>
+        const box=document.getElementById("ip")
+        box.addEventListener("click",()=>
+    {
+        box.style.backgroundColor="pink"
+    })
+
+    box.addEventListener("dblclick",()=>
+    {
+          box.style.backgroundColor="green"
+    })
+
+    box.addEventListener("mouseover",()=>
+{
+    box.style.backgroundColor="red"
+})
+
+box.addEventListener("mouseout",()=>
+{
+    box.style.backgroundColor="white"
+})
+
+box.addEventListener("mousemove",(e)=>
+{
+    box.innerText=`Mouse movement is ${e.offsetX} and ${e.offsetY}`
+})
+    </script>
+</body>
+</html>
+
+click
+dblclick
+mousemove
+mouseover
+mouseout
+for test purpose

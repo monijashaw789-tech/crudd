@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="tx" placeholder="enter the text">
+    </body>
+    <script>
+        const r = document.getElementById("tx")
+        r.addEventListener("keydown",(event)=>
+    console.log(`key presss is keydown ${event.key}`))
+
+    r.addEventListener("keyup",(event)=>
+console.log(`key up is ${event.key}`))
+
+ r.addEventListener("keypress",(event)=>
+console.log(`key up is ${event.key}`))
+
+    </script>
+</html>
+keyup
+keydown
+keypress is depricated
+for game key are used

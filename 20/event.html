@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Events</title>
+    <style>
+        body {
+            height: 2000vh;
+        }
+        #box {
+            width: 200px;
+            height: 200px;
+            padding: 20px;
+            margin: 20px;
+            border: 3px solid red;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h2>DOM CONTENT</h2>
+    <input type="text" id="ip" placeholder="start typing">
+    <br>
+    <div id="box">Click or hover on me</div>
+
+
+    <script>
+        // mOUSE eVENTS
+        const box = document.getElementById("box");
+        box.addEventListener("click", ()=> {
+            box.style.backgroundColor = "red";
+            box.style.color = "white";
+        })
+
+
+        box.addEventListener("dblclick", ()=> {
+            box.style.backgroundColor = "yellow";
+            box.style.color = "black";
+        })
+
+
+        box.addEventListener("mouseover", ()=> {
+            box.style.backgroundColor = "blue";
+            box.style.color = "yellow";
+        })
+
+
+        box.addEventListener("mouseout", ()=> {
+            box.style.backgroundColor = "green";
+            box.style.color = "black";
+        })
+
+
+        box.addEventListener("mousemove", (e)=> {
+            // console.log(`Mouse position is ${e.offsetX} and ${e.offsetY}`)
+            box.innerText = `Mouse position is ${e.offsetX} and ${e.offsetY}`;
+
+
+        })
+
+        //keyborad Events
+       const op = document.getElementById("ip")
+       op.addEventListener("keydown",(event)=>{
+            console.log(`key pressed (keydown) is ${event.key}`)
+       })
+
+
+       op.addEventListener("keyup",(event)=>{
+            console.log(`key pressed (keyup) is ${event.key}`)
+       })
+
+
+       op.addEventListener("keypress",(event)=>{
+            console.log(`key pressed is ${event.key}`)
+       })
+
+
+        //Window Events
+        document.addEventListener("DOMContentLoaded", () => {
+            console.log("Content loaded Successfully");
+        })
+
+
+        window.addEventListener("resize", ()=>{
+            alert("Window cannot be resized")
+            //to block
+        })
+
+
+        window.addEventListener('scroll', () => {
+            console.log('User is scrolling!');               //in console see result
+        });
+    </script>
+</body>
+</html>

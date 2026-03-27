@@ -1,0 +1,73 @@
+Form Validation---(Registration) user enter details in form and validate at client side using javascript is client side validation...using server is server side validation
+server side form validation is login...
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Side Verification Document</title>
+</head>
+<body>
+  <form>
+    <!-- username validation  no number only alphabet,only uppercase,minimum 2 to 100 character,no  empty-->
+     <label>USerName: </label>
+     <input type="text" name="username" id="inpu" oninput="toUpperCase()">
+     <br><br>
+     <label>Email</label>
+     <input type="email" name="email" id="em">
+     <br><br>
+     <button type="submit">Submit</button>
+     </form>
+<script>
+   
+     function toUpperCase() {
+const inp=document.getElementById("inpu")
+inp.value=inp.value.toUpperCase();
+     } 
+
+
+f=  document.querySelector("form")
+  f.addEventListener("submit",(e)=>{
+    e.preventDefault() //prevent the data from getting refreshed after submit data remain as it is in form
+
+
+ let reg = /^[a-zA-Z]+$/
+  let p = document.getElementById("inpu").value.trim();
+  if(p==="")
+  {
+    alert("should not be empty")
+  }else if(p.length<2)
+  {
+    alert("minimum of two character")
+  }else if(p.length>100)
+  {
+    alert("maximum of 100 character are allowed")
+  }
+  else if(!reg.test(p))
+  {
+    alert("not valid")
+  }else 
+  {
+    alert("valid")
+  }
+ })
+
+ const t= document.getElementById("em").value.trim()
+ let rr=/^[A-Za-Z.-]+$/
+
+ 
+
+</script>
+</body>
+</html>
+
+form validation is for 100 validation in javascript..
+improve user experience,data quality,improves server load..
+it is user side validation
+
+for verification it is server side validation
+ how do you prevent the data from refresh in form?
+ it get refreshed on submit the <form 
+ to prevent this we use one function preventDefault by target submit event in form

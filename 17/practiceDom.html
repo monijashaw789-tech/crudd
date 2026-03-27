@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="text">Code with Kodnest first para tag</p>
+    <h1 id="rest">My name is Gamman first heading tag</h1>
+    <p>This is Repeated Tag</p>
+    <h1>This is heading second tag</h1>
+    <script>
+        document.getElementById("rest").style.color="red"
+        document.getElementsByTagName("p")[0].style.backgroundColor="yellow"
+        let r=document.getElementsByTagName("p")
+        for(let i=0;i<r.length;i++)
+    {
+        r[0].style.backgroundColor="green"
+        r[1].style.color="purple"
+    }
+
+    document.querySelector("p").innerHTML="<h1>My name is gamana</h1>"
+    document.querySelectorAll(".text")[0].innerText="Lija is Nagpur"
+    document.getElementsByClassName("text")[0].style.color="purple"
+    </script>
+</body>
+</html>
+
+.style  
+.innertext  
+.innerhtml  
+.textcontent  
+getelementbyId
+getElementsByClassName[0] (" ")
+getElementsByTagName[0]
+querySelector
+querySelectorAll[0](" ") (".") ("#")
+getElementbyname("option")
+DOM ELEMENT method--createElement,addchild,removechild
+DOM ClassLIst Method---classList.add(highlight),classList.Toggle(highlight),classList.remove(highlight),classList.contains(highlight)
+DOM AttributeMethod--setAttribute("href","monija"),removeAttribute,getAttribute

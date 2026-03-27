@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- Dark mode and light mode  toggle and contain are used in interview as it is classlist so class selector applied -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle</title>
+    <style>
+        .highlight {
+            color: red;
+            background-color: black;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="text">Hello, World</h1>
+    <button onclick="addHighlight()">Add Highlight</button>
+    <button onclick="removeHighlight()">Remove Highlight</button>
+    <button onclick="toggleHighlight()">Toggle Highlight</button>
+    <button onclick="checkHighlight()">Check Highlight</button>
+    
+    <script>
+        let text = document.getElementById("text");
+
+
+        function addHighlight() {
+            text.classList.add("highlight");       //as it is class sohighlight is a class
+        }
+
+
+        function removeHighlight() {
+            text.classList.remove("highlight");
+        }
+
+
+        function toggleHighlight() {
+            text.classList.toggle("highlight");
+        }
+
+
+        function checkHighlight() {
+            if (text.classList.contains("highlight")) {
+                alert("Highlights applied");
+            } else {
+                alert("Highlights not applied");
+            }
+        }
+    </script>
+</html>

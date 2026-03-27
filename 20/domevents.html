@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <head>
+        <style>
+            body {
+            height:2000vh;
+            }
+        </style>
+    </head>
+</head>
+<body>
+    <h2>DOM Content</h2>
+    <input type="text" id="ip"  placeholder="start typing" >
+    <script>
+            //mouse event for test...mouse move for location latitude and longitude
+            //keyboard events
+
+            const op = document.getElementById("ip")                         //used in mobile number to block the character only allowed number keypress depricated it woeks for some key only  for games this are used
+            op.addEventListener("keydown",(event)=>{
+                console.log(`key pressed(keydown) is ${event.key}`)
+            })
+
+            const opp = document.getElementById("ip")
+            opp.addEventListener("keyup",(event)=>{
+                console.log(`key pressed(keyup) is ${event.key}`)
+            })
+            
+        //window events
+       document.addEventListener("DOMContentLoaded",()=>{console.log("content loaded success")})  //here two parameters event,task in function arrow 
+        
+        window.addEventListener("resize",()=>{alert("window not resize")})
+
+     window.addEventListener('scroll',()=>{console.log("user is scrolling")})
+    </script>
+</body>
+</html>
+
+DOM  Attrribute--get,remove,addattribute
+
+Events-Action..
+keyboard events---keypress,keyrelease
+Mouse events--hover,scroll,singleclick,doubleclick,move,(exam test)
+window events--resize,scroll,DOMcontentloaded,
+form events---submit event,input,reset,change
+
+keyboard event
+mouse event
+windows event
+form event
+
+in html event call by addeventlistener..
+
+windows event
+domcontentloaded--developer
+resize---exam test--copy
+scroll--navbar scrolling

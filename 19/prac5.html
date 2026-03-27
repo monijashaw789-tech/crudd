@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="on">Hi kodnest</h1>
+    <h1 class="many">Many there</h1>
+    <p>Selction by tagname</p>
+    <p>1.Document.getElementById
+        2.Document.getElementbyname
+        3.Document.getElementsbyTagname
+        4.Document.getElementsByClassName
+        5.document.querySelector
+        5.document.querySelectorAll
+        All should be in double quotes and queryselector only one elmenet and all can take classs, id,tag and written list
+    </p>
+    <button onclick="apply()">Click Here</button>
+     <script>
+              function apply()
+{            let p = document.getElementById("on").innerText="My name is monija"
+              let r = document.getElementsByClassName("many")[0].innerHTML=<b><i>Hii lija</i></b>
+             let q = document.querySelectorAll("p")
+             q.textContent="raja"
+              for(let i=0;i<q.length;i++)
+              {
+                q[0].style.color="red"
+                q[1].style.background="green"
+              }
+
+            }
+
+     </script>
+</body>
+</html>

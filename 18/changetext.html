@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>How are you</h1>
+    <p id="p1">Welcome</p>
+    <p>Thank you</p>
+    <script>
+        document.querySelector("h1").innerHTML="<span style='color:blue;'><i>welcome kod</i></span>"  //change tag and content no style give in span
+        document.getElementById("p1").innerText="how are you";
+        document.getElementsByTagName("p")[1].textContent="smile"  //chenge content in html no tag
+        let para=document.querySelectorAll("p");
+        for(let i=0;i<para.length;i++)               //here length is mandatory
+    {
+        para[i].style.color="red"
+        para[i].style.backgroundColor="yellow";
+    }
+    </script>
+</body>
+</html>
+<!-- inner text---access only visible text
+innerhtml change both content and tag
+textcontent---access hidden and visible text -->
